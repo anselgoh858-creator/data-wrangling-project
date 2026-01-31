@@ -1,6 +1,4 @@
-Got it — you want it in **GitHub README Markdown** with `##` headings, `---` separators, and **bold**.
 
----
 
 # Formula 1 Safety-Car Strategy — Data Wrangling & Baseline Model Validation
 
